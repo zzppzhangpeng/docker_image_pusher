@@ -1,1 +1,1 @@
-linuxserver/duplicati:2.3.0
+nacos:3.3.1
